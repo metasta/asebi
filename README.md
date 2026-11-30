@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは馬酔木明朝の旧版です。新版は [metasta/asebi-mincho](https://github.com/metasta/asebi-mincho) で配布中です。
+
 # 馬酔木明朝 Asebi Mincho
 
 フォント本体は[馬酔木明朝のサイト](https://metasta.github.io/asebi/)からダウンロードできます
