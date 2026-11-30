@@ -4,8 +4,5 @@
 ipamjm="$1"
 test -r "$ipamjm" || { echo "$ipamjm not found" >&2; exit 1; }
 
-spot -t post "$ipamjm" 2>/dev/null \
-	| tail -n 1 \
-	| tr ' ' '\n' \
-	| awk -F'[<>]' '!/^$/{print NR"\t"$2}' \
-	| sort
+python3 -c 'from fontTools.ttLib import TTFont; import sys; f = TTFont(sys.argv[1]); [print(f"{gid}\t{name}") for gid, name in enumerate(f.getGlyphOrder())]' "$ipamjm" \
+	| LC_ALL=C sort

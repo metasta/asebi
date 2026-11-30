@@ -7,6 +7,8 @@
 1. 必要なもの
   - `sh`, `tr`, `sort`, `awk` などの基本 UNIX コマンド群
   - Adobe Font Development Kit for Opentype ([www.adobe.com](http://www.adobe.com/jp/devnet/opentype/afdko.html))
+  - Python 3 と FontTools（`python3 -m pip install fonttools`）
+  - IPAmj の縮小には、提供終了した AFDKO `IS` の代わりに FontTools による座標変換を使用します。旧 `IS` の字形と完全に一致するとは限りません。
 2. `src` ディレクトリに以下のフォントを入れる
   - sammin.otf ([三番明朝 - www.akenotsuki.com](http://www.akenotsuki.com/eyeben/font/sammin.html))
   - otagi.otf ([愛宕明朝 - www.akenotsuki.com](http://www.akenotsuki.com/eyeben/font/otagi.html))

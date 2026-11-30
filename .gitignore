@@ -1,2 +1,27 @@
 _*
 current.fpr
+
+# ビルド成果物と一時ファイル
+/AsebiMin-Light.otf
+/asebi.CFF
+/asebi.cmap
+/asebi.name
+/asebi_hmtx.otf
+/asebi_hmtx.ttx
+/asebi_nomtx.otf
+/asebi_vmtx.otf
+/asebi_vmtx.ttx
+/build/
+/kanji-table/kanji-table.txt
+/table-CFF/*.CFF
+/table-CFF/*.map
+/table-CFF/cidfontinfo
+/table-cmap/asebi.cmap
+/table-mtx/asebi_hmtx.ttx
+/table-mtx/asebi_vmtx.ttx
+/table-name/*.CFF
+/table-name/*.otf
+/table-name/*.name
+/table-name/cidfontinfo-aj10
+/table-name/features
+/table-name/fontMenuNameDB

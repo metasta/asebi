@@ -19,11 +19,11 @@ kanji.map: ../kanji-table/kanji-table.txt
 ../kanji-table/kanji-table.txt:
 	cd ../kanji-table && $(MAKE)
 
-ipamjm.CFF: ../src/ipamjm.ttf
-	tx -cff ../src/ipamjm.ttf xipamjm2048.CFF 2>/dev/null
-	IS -cff -z2 xipamjm2048.CFF ipamjm.CFF 2>/dev/null
+ipamjm.CFF: ../src/ipamjm.ttf ../tools/normalize_ipamjm_cff.py
+	tx -cff +b -S -o xipamjm2048.CFF ../src/ipamjm.ttf
+	python3 ../tools/normalize_ipamjm_cff.py --ttf ../src/ipamjm.ttf --input xipamjm2048.CFF --output ipamjm.CFF
 
-otagi.map: ../src/otagi.otf
+otagi.map: ../src/otagi.otf bin/make-otagi-map.sh
 	perl bin/fdarray-check.pl ../src/otagi.otf \
 	| sh bin/make-otagi-map.sh \
 	> otagi.map

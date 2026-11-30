@@ -23,7 +23,7 @@ map/mj2gname-lsb-tsb.txt: map/tag2mj.txt map/tag2gname-lsb-tsb.txt
 	| cut -d ' ' -f 2- \
 	> map/mj2gname-lsb-tsb.txt
 
-map/tag2mj.txt: ../src/ipamjm.ttf
+map/tag2mj.txt: ../src/ipamjm.ttf bin/tag2mj.sh
 	sh bin/tag2mj.sh ../src/ipamjm.ttf \
 	> map/tag2mj.txt
 

@@ -31,6 +31,7 @@
 # done
 #
 
+# Genericのうち三番明朝にない末尾6字は愛宕明朝から補う。
 awk -F'[: ]' '!/Detected/ && !/Generic/ && !/Mana/{print $4}' \
 	| sed -e 's:/::g' \
 	| tr ',' '\n' \
@@ -41,4 +42,4 @@ awk -F'[: ]' '!/Detected/ && !/Generic/ && !/Mana/{print $4}' \
 			     if($0 == 23058){print $0,23059}
 			else if($0 == 23059){print $0,23058}
 			else                {print $0,$0}
-		}'
+		} END {for (i = 23180; i <= 23185; i++) print i, i}'
